@@ -1,7 +1,7 @@
 {
   "name": "db-sales",
   "scripts": {
-    "dev": "bun run --hot src/server.js"
+    "dev": "bun run --hot src/index.js"
   },
   "dependencies": {
     "hono": "^4.13.16"
